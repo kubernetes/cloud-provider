@@ -12,19 +12,19 @@ require (
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/time v0.16.0
-	k8s.io/api v0.0.0-20261117005148-17c8fe5e9f61
-	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
-	k8s.io/apiserver v0.0.0-20261117024408-8e83f4ab9e62
-	k8s.io/client-go v0.0.0-20261117011417-97be762673d7
-	k8s.io/component-base v0.0.0-20261113210150-fd8dd3143f25
-	k8s.io/component-helpers v0.0.0-20261116171701-007bb04ace79
-	k8s.io/controller-manager v0.0.0-20261117055315-1cd4100fc8bc
+	k8s.io/api v0.0.0-20261118001616-3e7d5d193640
+	k8s.io/apimachinery v0.0.0-20261205063337-a566a3a439e7
+	k8s.io/apiserver v0.0.0-20261118043714-20a58794dc98
+	k8s.io/client-go v0.0.0-20261118002137-71f6edbff835
+	k8s.io/component-base v0.0.0-20261205071130-367b67930192
+	k8s.io/component-helpers v0.0.0-20261117083632-b593592ac8c1
+	k8s.io/controller-manager v0.0.0-20261205084104-8a47778a44d8
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 )
 
 require (
-	cel.dev/cel-go v0.33.2 // indirect
+	cel.dev/cel-go v0.33.4 // indirect
 	cel.dev/expr v0.25.3 // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
@@ -98,9 +98,9 @@ require (
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
-	k8s.io/kms v0.0.0-20261113011445-38ce829591c7 // indirect
+	k8s.io/kms v0.0.0-20261205071829-bdba01b778be // indirect
 	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603 // indirect
-	k8s.io/streaming v0.0.0-20261113004134-5b6e1bfdb319 // indirect
+	k8s.io/streaming v0.0.0-20261205062653-0831821d2ac1 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.37.1 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect

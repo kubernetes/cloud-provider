@@ -12,13 +12,13 @@ require (
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/time v0.15.0
-	k8s.io/api v0.0.0-20261204175404-9b78ed0962cb
-	k8s.io/apimachinery v0.0.0-20261204174032-5614d8ea46d8
-	k8s.io/apiserver v0.0.0-20261204192426-4d3664a86f5d
-	k8s.io/client-go v0.0.0-20261204182210-4adab2d54937
-	k8s.io/component-base v0.0.0-20261204184732-7f611924bbcd
-	k8s.io/component-helpers v0.0.0-20261204185304-d008a0fb78d0
-	k8s.io/controller-manager v0.0.0-20261204210549-56997b0afbb1
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/apiserver v0.37.4
+	k8s.io/client-go v0.37.4
+	k8s.io/component-base v0.37.4
+	k8s.io/component-helpers v0.37.4
+	k8s.io/controller-manager v0.37.4
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 )
@@ -109,9 +109,9 @@ require (
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
-	k8s.io/kms v0.0.0-20261204185749-fc5821bc1e6f // indirect
+	k8s.io/kms v0.37.4 // indirect
 	k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad // indirect
-	k8s.io/streaming v0.0.0-20261204172915-625c1067bd6f // indirect
+	k8s.io/streaming v0.37.4 // indirect
 	sigs.k8s.io/apiserver-network-proxy/konnectivity-client v0.36.0 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect

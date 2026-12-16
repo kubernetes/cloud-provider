@@ -12,10 +12,10 @@ require (
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/time v0.16.0
-	k8s.io/api v0.0.0-20261208212703-2a1df66fd425
-	k8s.io/apimachinery v0.0.0-20261208211314-a170227fc539
-	k8s.io/apiserver v0.0.0-20261208231932-59f19fe91e9a
-	k8s.io/client-go v0.0.0-20261208214400-164b198e2d65
+	k8s.io/api v0.0.0-20261216214329-b72508afbf07
+	k8s.io/apimachinery v0.0.0-20261216213841-4fdb61f4a63e
+	k8s.io/apiserver v0.0.0-20261216221804-fb96bdd69d2c
+	k8s.io/client-go v0.0.0-20261216214934-c5caab63b99d
 	k8s.io/component-base v0.0.0-20261208225412-e4ce34760240
 	k8s.io/component-helpers v0.0.0-20261208230242-099a813adf11
 	k8s.io/controller-manager v0.0.0-20261209013150-7376102ebb2a
